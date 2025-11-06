@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "react": "16.9.0",
-    "react-native": "0.61.5",
+    "react-native": "0.82.1",
     "react-native-file-share-intent": "github:jacquesbonet/react-native-file-share-intent"
   },
   "devDependencies": {
